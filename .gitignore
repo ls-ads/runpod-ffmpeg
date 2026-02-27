@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables
+.env
+.env.local
+
+# UV
+.uv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+tmp/
+ffmpeg-serve-src/
+*.engine
+*.log
